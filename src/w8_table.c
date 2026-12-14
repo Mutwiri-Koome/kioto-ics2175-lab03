@@ -32,12 +32,12 @@ int main(void) {
     int sum = 0;
 
     /* Outer loop iterates over each row from 1 to rows */
-    for (int r = 1; r <= rows; r++) {
-        printf("Row %d:", r);
+    for (int row = 1; row <= rows; row++) {
+        printf("Row %d:", row);
 
-        /* Inner loop computes, prints, and accumulates each column value in row r */
-        for (int c = 1; c <= cols; c++) {
-            int val = r * c + GRID_K;
+        /* Inner loop computes, prints, and accumulates each column value in row */
+        for (int col = 1; col <= cols; col++) {
+            int val = row * col + GRID_K;
             printf(" %d", val);
             sum += val;
         }

@@ -2,7 +2,7 @@
 
 **Name / Reg / GitHub:** Victor Koome Mutwiri / ENB/211/0042/25 / Mutwiri-Koome
 **Fork URL:** https://github.com/Mutwiri-Koome/kioto-ics2175-lab03
-**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/63
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/51
 
 ## 1. Objective
 The objective of Lab 03 was to implement, compile, and validate C programs covering Weeks 5 through 9 of ICS 2175—specifically type conversions, data types, arithmetic and relational expressions, conditional branching, switch-case menus, loop accumulators, nested loops, and modular functions—while following strict compiler warning flags (`-Wall -Wextra`), code-quality standards, and a structured Git/GitHub pull-request workflow.
